@@ -1,9 +1,8 @@
 # Privy
 
+Open-source, DPDP-aligned privacy infrastructure for AI applications. Detect, redact and tokenize Indian PII before it reaches external LLM providers.
+
 **Open-source, DPDP-aligned privacy infrastructure for AI applications.**
-
-** Open-source, DPDP-aligned privacy infrastructure for AI applications. Detect, redact and tokenize Indian PII before it reaches external LLM providers. **
-
 
 
 Detect. Redact. Protect.
