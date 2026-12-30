@@ -2,6 +2,10 @@
 
 **Open-source, DPDP-aligned privacy infrastructure for AI applications.**
 
+** Open-source, DPDP-aligned privacy infrastructure for AI applications. Detect, redact and tokenize Indian PII before it reaches external LLM providers. **
+
+
+
 Detect. Redact. Protect.
 
 Privy is an open-source privacy gateway designed to protect sensitive personal information before it reaches external Large Language Model (LLM) providers.
